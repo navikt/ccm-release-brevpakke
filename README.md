@@ -11,7 +11,6 @@ Brevpakker:
 * [foersteside-brevpakke](https://github.com/navikt/foersteside-brevpakke)
 * [melosys-brevpakke](https://github.com/navikt/melosys-brevpakke)
 * [ur-brevpakke](https://github.com/navikt/ur-brevpakke)
-* [gosys-brevpakke](https://github.com/navikt/gosys-brevpakke)
 
 Test-avhengighet brukt av brevpakkene:
 * [brevpakke-tester](https://github.com/navikt/brevpakke-tester)
